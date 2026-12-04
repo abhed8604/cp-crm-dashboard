@@ -1,0 +1,241 @@
+cp_id,cp_name,cp_type,city,home_locality,onboarded_on,team_size,experience_yrs,app_user,visits,done,noshow,gate_rej,offers,booked,registered,pending,forfeited,avg_v2b,avg_b2r,avg_v2r,last_visit,noshow_pct,conv_pct,forf_pct,days_idle,segment,is_fast_closer
+CP205,Galaxy Infra,Firm,Gurgaon,New Gurgaon,2026-01-27,15,10,N,52,35,14,1,12,12,8,2,2,11.25,47.875,55.75,2026-11-04,26.923076923076923,23.076923076923077,16.666666666666664,19.0,Core High-Volume Converters,False
+CP157,Om Realtors,Individual,Ghaziabad,Indirapuram,2025-07-02,1,13,Y,53,34,15,0,8,8,4,3,1,6.125,32.25,38.75,2026-11-23,28.30188679245283,15.09433962264151,12.5,0.0,Core High-Volume Converters,True
+CP224,Royal Realtors,Individual,Ghaziabad,Indirapuram,2025-11-11,1,11,N,50,30,15,3,6,6,5,0,1,7.833333333333333,39.8,46.2,2026-11-21,30.0,12.0,16.666666666666664,2.0,Core High-Volume Converters,True
+CP115,Trust Associates,Individual,Ghaziabad,Indirapuram,2025-10-17,1,2,Y,31,20,8,1,5,5,2,0,3,10.2,58.5,68.0,2026-11-02,25.806451612903224,16.129032258064516,60.0,21.0,Core High-Volume Converters,False
+CP079,Elite Estates,Firm,Noida,Greater Noida,2026-04-15,4,14,N,37,24,10,2,6,5,3,1,1,24.6,50.0,76.33333333333333,2026-11-21,27.027027027027028,13.513513513513514,20.0,2.0,Core High-Volume Converters,False
+CP113,Shree Realtors,Individual,Ghaziabad,Indirapuram,2025-11-21,1,8,N,9,7,1,0,4,4,2,2,0,6.25,35.5,37.5,2026-11-05,11.11111111111111,44.44444444444444,0.0,18.0,Hidden High-Potential,True
+CP122,Urban Realtors,Individual,Noida,Noida Expressway,2025-05-14,1,10,Y,11,9,1,1,4,4,3,1,0,14.75,47.333333333333336,53.0,2026-11-22,9.090909090909092,36.36363636363637,0.0,1.0,Hidden High-Potential,False
+CP117,Krishna Infra,Individual,Noida,Greater Noida,2025-08-28,1,1,N,28,20,5,1,4,4,2,0,2,9.5,47.0,49.0,2026-11-21,17.857142857142858,14.285714285714285,50.0,2.0,Core High-Volume Converters,True
+CP226,Star Realty,Individual,Gurgaon,Sohna Road,2026-04-12,1,4,Y,5,3,1,0,3,3,0,1,2,15.333333333333334,,,2026-10-09,20.0,60.0,66.66666666666666,45.0,Dormant (Lapsed 45d+),False
+CP218,Galaxy Realty,Individual,Noida,Greater Noida,2025-03-03,1,13,N,39,25,9,4,3,3,1,2,0,12.0,58.0,69.0,2026-11-23,23.076923076923077,7.6923076923076925,0.0,0.0,Core High-Volume Converters,False
+CP053,Galaxy Homes,Individual,Gurgaon,New Gurgaon,2026-04-05,1,8,Y,65,37,20,5,3,3,2,0,1,15.0,46.5,67.5,2026-11-22,30.76923076923077,4.615384615384616,33.33333333333333,1.0,High-Visit Low-Booking,False
+CP150,Prime Realtors,Firm,Noida,Noida Expressway,2025-04-03,13,12,N,72,48,18,3,3,3,2,1,0,24.666666666666668,46.0,61.0,2026-11-17,25.0,4.166666666666666,0.0,6.0,High-Visit Low-Booking,False
+CP009,Metro Realty,Individual,Noida,Central Noida,2025-08-23,1,2,N,76,47,27,0,4,3,0,2,1,39.666666666666664,,,2026-11-23,35.526315789473685,3.9473684210526314,33.33333333333333,0.0,High-Visit Low-Booking,False
+CP043,Krishna Realtors,Individual,Ghaziabad,Crossings Republik,2026-05-26,1,2,Y,5,2,3,0,2,2,1,0,1,4.5,36.0,39.0,2026-10-23,60.0,40.0,50.0,31.0,Hidden High-Potential,True
+CP195,Om Realtors,Aggregator,Gurgaon,Golf Course Ext,2026-05-16,15,13,Y,5,4,1,0,2,2,2,0,0,2.5,55.0,57.5,2026-11-02,20.0,40.0,0.0,21.0,Hidden High-Potential,False
+CP187,Sai Homes,Individual,Noida,Noida Extension,2025-08-17,1,0,Y,7,6,1,0,2,2,1,1,0,18.0,44.0,79.0,2026-11-08,14.285714285714285,28.57142857142857,0.0,15.0,Hidden High-Potential,False
+CP170,Metro Properties,Firm,Noida,Greater Noida,2026-02-27,14,5,N,8,5,3,0,2,2,1,1,0,36.0,51.0,56.0,2026-11-01,37.5,25.0,0.0,22.0,Hidden High-Potential,False
+CP220,Shree Properties,Firm,Noida,Central Noida,2025-02-24,3,9,N,9,7,1,1,2,2,1,0,1,16.5,64.0,70.0,2026-11-11,11.11111111111111,22.22222222222222,50.0,12.0,Hidden High-Potential,False
+CP225,Om Estates,Individual,Ghaziabad,Crossings Republik,2025-04-15,1,13,Y,9,9,0,0,2,2,1,1,0,9.5,27.0,32.0,2026-11-23,0.0,22.22222222222222,0.0,0.0,Hidden High-Potential,True
+CP190,Urban Associates,Individual,Gurgaon,Golf Course Ext,2026-02-19,1,3,N,12,10,0,2,2,2,0,2,0,2.0,,,2026-11-22,0.0,16.666666666666664,0.0,1.0,Hidden High-Potential,False
+CP021,Urban Realty,Individual,Gurgaon,Golf Course Ext,2026-02-26,1,3,Y,15,10,2,0,2,2,0,2,0,12.0,,,2026-11-21,13.333333333333334,13.333333333333334,0.0,2.0,Hidden High-Potential,False
+CP049,Metro Homes,Individual,Noida,Noida Expressway,2025-06-29,1,15,Y,15,11,4,0,2,2,1,1,0,1.5,30.0,31.0,2026-11-22,26.666666666666668,13.333333333333334,0.0,1.0,Hidden High-Potential,True
+CP001,Star Realty,Individual,Noida,Greater Noida,2025-03-15,1,14,N,38,27,8,2,2,2,2,0,0,9.0,43.5,52.5,2026-11-14,21.052631578947366,5.263157894736842,0.0,9.0,Core High-Volume Converters,False
+CP039,Sai Realtors,Individual,Noida,Noida Expressway,2026-03-24,1,14,N,70,48,20,1,2,2,1,0,1,12.0,22.0,24.0,2026-11-17,28.57142857142857,2.857142857142857,50.0,6.0,High-Visit Low-Booking,False
+CP166,Elite Realtors,Firm,Noida,Greater Noida,2025-12-26,11,4,Y,2,1,1,0,1,1,0,0,1,8.0,,,2026-11-10,50.0,50.0,100.0,13.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP096,Shree Realtors,Individual,Noida,Greater Noida,2026-04-08,1,15,Y,3,3,0,0,1,1,1,0,0,28.0,73.0,101.0,2026-09-16,0.0,33.33333333333333,0.0,68.0,Dormant (Lapsed 45d+),False
+CP207,Elite Estates,Firm,Noida,Greater Noida,2025-01-19,9,2,N,3,2,1,0,1,1,1,0,0,6.0,68.0,74.0,2026-10-13,33.33333333333333,33.33333333333333,0.0,41.0,Hidden High-Potential,False
+CP208,Elite Realty,Firm,Gurgaon,New Gurgaon,2025-02-21,12,4,Y,3,3,0,0,1,1,1,0,0,1.0,30.0,31.0,2026-06-27,0.0,33.33333333333333,0.0,149.0,Dormant (Lapsed 45d+),True
+CP060,Royal Estates,Individual,Gurgaon,Sohna Road,2025-06-16,1,15,N,4,3,1,0,1,1,1,0,0,12.0,48.0,60.0,2026-11-13,25.0,25.0,0.0,10.0,Hidden High-Potential,False
+CP062,Dream Realty,Firm,Gurgaon,New Gurgaon,2026-02-06,13,5,N,5,3,1,1,1,1,0,0,1,15.0,,,2026-10-17,20.0,20.0,100.0,37.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP100,Krishna Properties,Individual,Noida,Central Noida,2026-02-14,1,0,Y,5,5,0,0,1,1,0,0,1,11.0,,,2026-10-21,0.0,20.0,100.0,33.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP106,Om Homes,Individual,Noida,Central Noida,2025-05-06,1,6,Y,5,4,1,0,1,1,1,0,0,2.0,41.0,43.0,2026-11-08,20.0,20.0,0.0,15.0,Hidden High-Potential,True
+CP142,Sai Homes,Individual,Gurgaon,Sohna Road,2025-08-27,1,15,N,5,3,0,1,1,1,0,0,1,4.0,,,2026-11-23,0.0,20.0,100.0,0.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP167,Galaxy Realtors,Individual,Gurgaon,Dwarka Expressway,2025-05-12,1,15,Y,5,3,2,0,1,1,1,0,0,21.0,29.0,50.0,2026-11-01,40.0,20.0,0.0,22.0,Hidden High-Potential,False
+CP240,Metro Estates,Individual,Noida,Noida Extension,2025-02-28,1,7,N,5,4,1,0,1,1,0,1,0,32.0,,,2026-10-13,20.0,20.0,0.0,41.0,Hidden High-Potential,False
+CP014,Sai Infra,Firm,Noida,Central Noida,2025-10-30,22,6,N,6,5,0,1,1,1,0,0,1,31.0,,,2026-10-06,0.0,16.666666666666664,100.0,48.0,Dormant (Lapsed 45d+),False
+CP103,Sai Realty,Firm,Noida,Noida Expressway,2025-03-01,24,12,Y,6,4,2,0,1,1,0,1,0,57.0,,,2026-11-23,33.33333333333333,16.666666666666664,0.0,0.0,Hidden High-Potential,False
+CP123,Elite Homes,Individual,Gurgaon,Golf Course Ext,2025-10-25,1,8,Y,6,4,1,0,1,1,1,0,0,56.0,54.0,110.0,2026-11-22,16.666666666666664,16.666666666666664,0.0,1.0,Hidden High-Potential,False
+CP203,Star Estates,Individual,Ghaziabad,Crossings Republik,2025-09-18,1,6,Y,6,5,1,0,1,1,1,0,0,36.0,29.0,65.0,2026-10-19,16.666666666666664,16.666666666666664,0.0,35.0,Hidden High-Potential,False
+CP026,Om Properties,Firm,Gurgaon,New Gurgaon,2025-07-15,9,7,Y,7,5,0,2,1,1,1,0,0,49.0,42.0,91.0,2026-10-20,0.0,14.285714285714285,0.0,34.0,Hidden High-Potential,False
+CP084,Prime Associates,Firm,Ghaziabad,Indirapuram,2026-01-07,13,7,N,7,4,3,0,1,1,1,0,0,17.0,20.0,37.0,2026-11-12,42.857142857142854,14.285714285714285,0.0,11.0,Hidden High-Potential,True
+CP109,Prime Estates,Individual,Ghaziabad,Indirapuram,2025-12-30,1,12,Y,7,4,2,1,1,1,0,0,1,1.0,,,2026-11-15,28.57142857142857,14.285714285714285,100.0,8.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP149,Metro Associates,Individual,Noida,Central Noida,2025-01-22,1,7,Y,7,5,2,0,1,1,1,0,0,12.0,73.0,85.0,2026-10-12,28.57142857142857,14.285714285714285,0.0,42.0,Hidden High-Potential,False
+CP174,Metro Estates,Firm,Gurgaon,Dwarka Expressway,2025-06-30,2,15,N,7,4,3,0,1,1,0,1,0,6.0,,,2026-10-11,42.857142857142854,14.285714285714285,0.0,43.0,Hidden High-Potential,False
+CP175,Royal Associates,Firm,Noida,Greater Noida,2025-04-20,15,5,N,7,7,0,0,1,1,1,0,0,2.0,59.0,61.0,2026-10-24,0.0,14.285714285714285,0.0,30.0,Hidden High-Potential,False
+CP004,Sai Infra,Individual,Noida,Noida Extension,2026-03-21,1,1,N,8,7,1,0,1,1,1,0,0,30.0,25.0,55.0,2026-11-03,12.5,12.5,0.0,20.0,Hidden High-Potential,False
+CP052,Galaxy Properties,Firm,Gurgaon,New Gurgaon,2026-03-25,3,2,N,8,4,1,0,1,1,1,0,0,9.0,66.0,75.0,2026-11-05,12.5,12.5,0.0,18.0,Hidden High-Potential,False
+CP227,Galaxy Realtors,Individual,Ghaziabad,Raj Nagar Extension,2025-08-11,1,9,Y,8,5,2,1,1,1,0,1,0,21.0,,,2026-11-04,25.0,12.5,0.0,19.0,Hidden High-Potential,False
+CP050,Balaji Properties,Firm,Noida,Noida Expressway,2025-11-06,8,13,Y,9,4,4,0,1,1,1,0,0,10.0,47.0,57.0,2026-11-20,44.44444444444444,11.11111111111111,0.0,3.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP073,Elite Realtors,Firm,Ghaziabad,Crossings Republik,2025-02-01,9,14,N,9,7,1,1,1,1,0,1,0,6.0,,,2026-11-03,11.11111111111111,11.11111111111111,0.0,20.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP148,Dream Homes,Individual,Ghaziabad,Raj Nagar Extension,2025-04-16,1,10,Y,9,6,2,1,1,1,1,0,0,3.0,49.0,52.0,2026-11-08,22.22222222222222,11.11111111111111,0.0,15.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP158,Trust Infra,Firm,Gurgaon,Golf Course Ext,2025-09-24,12,14,N,9,8,1,0,1,1,0,0,1,24.0,,,2026-11-18,11.11111111111111,11.11111111111111,100.0,5.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP180,Elite Infra,Individual,Noida,Greater Noida,2026-04-20,1,9,Y,9,7,1,1,1,1,1,0,0,55.0,23.0,78.0,2026-11-18,11.11111111111111,11.11111111111111,0.0,5.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP192,Sai Estates,Individual,Noida,Central Noida,2026-04-15,1,3,Y,9,5,3,0,1,1,1,0,0,17.0,24.0,41.0,2026-11-13,33.33333333333333,11.11111111111111,0.0,10.0,Mid/Low-Vol (High Forf / Mod Conv),True
+CP019,Sai Homes,Aggregator,Ghaziabad,Indirapuram,2025-11-17,15,6,Y,10,6,2,0,1,1,0,0,1,52.0,,,2026-11-07,20.0,10.0,100.0,16.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP121,Balaji Estates,Aggregator,Ghaziabad,Crossings Republik,2026-05-11,15,12,Y,10,7,2,0,1,1,1,0,0,7.0,58.0,65.0,2026-11-23,20.0,10.0,0.0,0.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP169,Krishna Associates,Individual,Ghaziabad,Crossings Republik,2026-02-01,1,15,Y,10,7,3,0,1,1,0,0,1,73.0,,,2026-11-18,30.0,10.0,100.0,5.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP173,Shree Estates,Firm,Gurgaon,Golf Course Ext,2025-11-09,6,12,N,10,7,0,3,1,1,0,0,1,12.0,,,2026-11-10,0.0,10.0,100.0,13.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP101,Urban Homes,Individual,Gurgaon,Golf Course Ext,2026-03-01,1,11,N,11,8,3,0,1,1,0,1,0,22.0,,,2026-10-31,27.27272727272727,9.090909090909092,0.0,23.0,Mid/Low-Vol (High Forf / Mod Conv),False
+CP012,Shree Realty,Individual,Noida,Central Noida,2026-04-28,1,0,Y,12,8,0,2,1,1,1,0,0,1.0,47.0,48.0,2026-11-14,0.0,8.333333333333332,0.0,9.0,Mid/Low-Vol (High Forf / Mod Conv),True
+CP086,Star Homes,Individual,Gurgaon,Golf Course Ext,2025-06-07,1,0,N,25,20,4,0,1,1,1,0,0,39.0,26.0,65.0,2026-11-21,16.0,4.0,0.0,2.0,High-Visit Low-Booking,False
+CP077,Sai Infra,Individual,Noida,Central Noida,2025-08-31,1,0,N,33,27,4,1,1,1,0,0,1,5.0,,,2026-11-17,12.121212121212121,3.0303030303030303,100.0,6.0,High-Visit Low-Booking,False
+CP161,Golden Associates,Firm,Noida,Central Noida,2025-05-10,13,0,N,35,23,10,1,1,1,0,0,1,13.0,,,2026-11-22,28.57142857142857,2.857142857142857,100.0,1.0,High-Visit Low-Booking,False
+CP200,Balaji Homes,Firm,Noida,Noida Expressway,2025-12-26,5,12,Y,44,32,9,0,1,1,1,0,0,8.0,52.0,60.0,2026-11-21,20.454545454545457,2.272727272727273,0.0,2.0,High-Visit Low-Booking,False
+CP145,Trust Associates,Individual,Noida,Greater Noida,2025-05-26,1,10,N,66,33,33,0,2,1,0,0,1,2.0,,,2026-11-21,50.0,1.5151515151515151,100.0,2.0,High-Visit Low-Booking,False
+CP135,Balaji Estates,Firm,Gurgaon,Sohna Road,2025-02-19,19,7,N,67,38,25,4,1,1,1,0,0,61.0,71.0,132.0,2026-11-23,37.3134328358209,1.4925373134328357,0.0,0.0,High-Visit Low-Booking,False
+CP013,Metro Realtors,Individual,Gurgaon,Golf Course Ext,2025-02-12,1,15,N,72,46,21,2,1,1,0,0,1,1.0,,,2026-11-22,29.166666666666668,1.3888888888888888,100.0,1.0,High-Visit Low-Booking,False
+CP066,Sai Associates,Firm,Ghaziabad,Indirapuram,2026-02-17,22,3,Y,72,46,22,3,1,1,1,0,0,13.0,29.0,42.0,2026-11-23,30.555555555555557,1.3888888888888888,0.0,0.0,High-Visit Low-Booking,False
+CP151,Krishna Properties,Individual,Gurgaon,Golf Course Ext,2025-05-19,1,12,Y,73,42,22,4,1,1,0,0,1,1.0,,,2026-11-21,30.136986301369863,1.36986301369863,100.0,2.0,High-Visit Low-Booking,False
+CP054,Balaji Infra,Individual,Noida,Central Noida,2025-11-18,1,15,N,77,47,24,4,1,1,1,0,0,14.0,62.0,76.0,2026-11-19,31.16883116883117,1.2987012987012987,0.0,4.0,High-Visit Low-Booking,False
+CP147,Elite Homes,Individual,Gurgaon,Sohna Road,2025-12-18,1,8,N,77,45,24,6,1,1,1,0,0,3.0,41.0,44.0,2026-11-20,31.16883116883117,1.2987012987012987,0.0,3.0,High-Visit Low-Booking,False
+CP185,Balaji Homes,Individual,Ghaziabad,Indirapuram,2025-11-12,1,3,N,79,44,27,4,1,1,0,0,1,25.0,,,2026-11-22,34.177215189873415,1.2658227848101267,100.0,1.0,High-Visit Low-Booking,False
+CP133,Shree Properties,Firm,Ghaziabad,Indirapuram,2026-05-01,10,13,Y,81,55,23,2,0,0,0,0,0,,,,2026-11-23,28.39506172839506,0.0,,0.0,High-Visit Low-Booking,False
+CP206,Golden Properties,Firm,Gurgaon,Sohna Road,2025-02-11,10,14,Y,81,45,30,4,1,0,0,0,0,,,,2026-11-22,37.03703703703704,0.0,,1.0,High-Visit Low-Booking,False
+CP213,Galaxy Realtors,Firm,Gurgaon,Golf Course Ext,2025-11-03,6,12,Y,79,47,24,2,1,0,0,0,0,,,,2026-11-14,30.37974683544304,0.0,,9.0,High-Visit Low-Booking,False
+CP028,Sai Homes,Firm,Noida,Greater Noida,2025-07-27,3,3,Y,69,43,21,4,0,0,0,0,0,,,,2026-11-23,30.434782608695656,0.0,,0.0,High-Visit Low-Booking,False
+CP006,Shree Realtors,Firm,Ghaziabad,Raj Nagar Extension,2026-04-30,8,7,Y,62,32,24,4,0,0,0,0,0,,,,2026-11-23,38.70967741935484,0.0,,0.0,High-Visit Low-Booking,False
+CP235,Metro Properties,Individual,Noida,Noida Expressway,2025-01-25,1,13,Y,40,31,6,2,0,0,0,0,0,,,,2026-11-15,15.0,0.0,,8.0,High-Visit Low-Booking,False
+CP229,Star Homes,Firm,Noida,Greater Noida,2025-04-10,6,11,Y,31,21,7,2,1,0,0,0,0,,,,2026-11-23,22.58064516129032,0.0,,0.0,High-Visit Low-Booking,False
+CP003,Trust Estates,Individual,Ghaziabad,Indirapuram,2025-07-22,1,3,N,15,13,1,1,0,0,0,0,0,,,,2026-11-15,6.666666666666667,0.0,,8.0,Low-Volume Non-Converters,False
+CP120,Elite Properties,Firm,Ghaziabad,Indirapuram,2025-05-31,2,0,Y,11,5,3,3,0,0,0,0,0,,,,2026-10-04,27.27272727272727,0.0,,50.0,Dormant (Lapsed 45d+),False
+CP165,Star Properties,Individual,Noida,Central Noida,2025-10-27,1,8,Y,11,7,3,0,0,0,0,0,0,,,,2026-10-27,27.27272727272727,0.0,,27.0,Low-Volume Non-Converters,False
+CP191,Dream Infra,Firm,Noida,Noida Extension,2025-02-03,17,10,N,11,6,4,0,0,0,0,0,0,,,,2026-11-10,36.36363636363637,0.0,,13.0,Low-Volume Non-Converters,False
+CP210,Krishna Infra,Firm,Gurgaon,New Gurgaon,2026-02-26,4,14,Y,11,9,1,1,0,0,0,0,0,,,,2026-11-19,9.090909090909092,0.0,,4.0,Low-Volume Non-Converters,False
+CP008,Balaji Realtors,Individual,Noida,Greater Noida,2026-05-30,1,14,N,10,8,1,1,0,0,0,0,0,,,,2026-11-07,10.0,0.0,,16.0,Low-Volume Non-Converters,False
+CP025,Om Infra,Firm,Ghaziabad,Crossings Republik,2025-10-12,17,4,N,10,7,3,0,0,0,0,0,0,,,,2026-11-17,30.0,0.0,,6.0,Low-Volume Non-Converters,False
+CP051,Royal Infra,Individual,Gurgaon,Golf Course Ext,2025-11-17,1,10,Y,10,7,0,1,0,0,0,0,0,,,,2026-11-03,0.0,0.0,,20.0,Low-Volume Non-Converters,False
+CP056,Balaji Associates,Aggregator,Ghaziabad,Crossings Republik,2026-05-11,10,11,N,10,7,3,0,0,0,0,0,0,,,,2026-10-01,30.0,0.0,,53.0,Dormant (Lapsed 45d+),False
+CP063,Urban Associates,Individual,Gurgaon,Golf Course Ext,2026-04-18,1,12,Y,10,6,2,1,0,0,0,0,0,,,,2026-11-05,20.0,0.0,,18.0,Low-Volume Non-Converters,False
+CP082,Urban Infra,Aggregator,Gurgaon,Sohna Road,2026-02-23,2,8,Y,10,5,4,0,0,0,0,0,0,,,,2026-11-15,40.0,0.0,,8.0,Low-Volume Non-Converters,False
+CP124,Sai Realty,Individual,Gurgaon,Dwarka Expressway,2025-09-07,1,14,Y,10,7,2,0,0,0,0,0,0,,,,2026-11-11,20.0,0.0,,12.0,Low-Volume Non-Converters,False
+CP134,Sai Estates,Individual,Ghaziabad,Crossings Republik,2026-05-13,1,8,Y,10,5,4,1,0,0,0,0,0,,,,2026-11-22,40.0,0.0,,1.0,Low-Volume Non-Converters,False
+CP194,Golden Homes,Individual,Noida,Central Noida,2026-05-14,1,2,Y,10,6,3,1,1,0,0,0,0,,,,2026-11-10,30.0,0.0,,13.0,Low-Volume Non-Converters,False
+CP017,Trust Homes,Firm,Gurgaon,Dwarka Expressway,2025-10-06,7,6,N,9,7,1,1,0,0,0,0,0,,,,2026-10-05,11.11111111111111,0.0,,49.0,Dormant (Lapsed 45d+),False
+CP023,Sai Realtors,Individual,Noida,Noida Extension,2025-11-16,1,2,Y,9,7,2,0,0,0,0,0,0,,,,2026-11-20,22.22222222222222,0.0,,3.0,Low-Volume Non-Converters,False
+CP027,Balaji Infra,Individual,Gurgaon,New Gurgaon,2025-05-19,1,6,N,9,7,1,0,0,0,0,0,0,,,,2026-11-01,11.11111111111111,0.0,,22.0,Low-Volume Non-Converters,False
+CP037,Metro Properties,Aggregator,Gurgaon,Dwarka Expressway,2025-10-01,24,9,Y,9,4,3,1,0,0,0,0,0,,,,2026-11-23,33.33333333333333,0.0,,0.0,Low-Volume Non-Converters,False
+CP042,Galaxy Infra,Firm,Gurgaon,Dwarka Expressway,2025-03-16,2,12,N,9,6,2,0,0,0,0,0,0,,,,2026-11-12,22.22222222222222,0.0,,11.0,Low-Volume Non-Converters,False
+CP067,Urban Realtors,Individual,Gurgaon,Golf Course Ext,2025-02-26,1,9,N,9,6,3,0,0,0,0,0,0,,,,2026-11-12,33.33333333333333,0.0,,11.0,Low-Volume Non-Converters,False
+CP072,Metro Associates,Individual,Gurgaon,New Gurgaon,2025-09-10,1,14,N,9,7,1,1,0,0,0,0,0,,,,2026-09-16,11.11111111111111,0.0,,68.0,Dormant (Lapsed 45d+),False
+CP177,Krishna Properties,Individual,Ghaziabad,Indirapuram,2025-05-18,1,1,Y,9,4,3,2,0,0,0,0,0,,,,2026-11-20,33.33333333333333,0.0,,3.0,Low-Volume Non-Converters,False
+CP032,Balaji Realty,Individual,Noida,Greater Noida,2025-08-19,1,2,N,8,5,3,0,0,0,0,0,0,,,,2026-11-13,37.5,0.0,,10.0,Low-Volume Non-Converters,False
+CP038,Balaji Realtors,Firm,Gurgaon,Dwarka Expressway,2025-07-30,17,2,N,8,6,1,1,0,0,0,0,0,,,,2026-11-22,12.5,0.0,,1.0,Low-Volume Non-Converters,False
+CP048,Dream Estates,Individual,Gurgaon,Dwarka Expressway,2025-11-25,1,6,Y,8,7,0,1,0,0,0,0,0,,,,2026-10-20,0.0,0.0,,34.0,Low-Volume Non-Converters,False
+CP068,Elite Realty,Firm,Noida,Noida Extension,2025-02-21,2,11,Y,8,7,1,0,0,0,0,0,0,,,,2026-11-15,12.5,0.0,,8.0,Low-Volume Non-Converters,False
+CP111,Shree Realtors,Firm,Noida,Central Noida,2025-08-11,21,3,Y,8,5,2,1,0,0,0,0,0,,,,2026-11-23,25.0,0.0,,0.0,Low-Volume Non-Converters,False
+CP125,Elite Realtors,Individual,Gurgaon,Golf Course Ext,2025-07-27,1,1,N,8,7,1,0,0,0,0,0,0,,,,2026-11-13,12.5,0.0,,10.0,Low-Volume Non-Converters,False
+CP155,Dream Realty,Individual,Ghaziabad,Crossings Republik,2025-08-26,1,2,N,8,8,0,0,1,0,0,0,0,,,,2026-11-18,0.0,0.0,,5.0,Low-Volume Non-Converters,False
+CP168,Royal Estates,Individual,Noida,Noida Expressway,2026-04-07,1,11,Y,8,7,1,0,0,0,0,0,0,,,,2026-11-20,12.5,0.0,,3.0,Low-Volume Non-Converters,False
+CP176,Prime Estates,Individual,Gurgaon,New Gurgaon,2025-05-02,1,8,Y,8,4,3,1,0,0,0,0,0,,,,2026-11-03,37.5,0.0,,20.0,Low-Volume Non-Converters,False
+CP184,Sai Properties,Firm,Ghaziabad,Indirapuram,2025-05-31,4,4,Y,8,7,1,0,0,0,0,0,0,,,,2026-10-20,12.5,0.0,,34.0,Low-Volume Non-Converters,False
+CP202,Star Properties,Individual,Noida,Noida Extension,2025-05-05,1,7,N,8,4,0,1,0,0,0,0,0,,,,2026-11-21,0.0,0.0,,2.0,Low-Volume Non-Converters,False
+CP204,Shree Associates,Firm,Ghaziabad,Crossings Republik,2025-02-03,23,6,Y,8,4,3,1,0,0,0,0,0,,,,2026-11-09,37.5,0.0,,14.0,Low-Volume Non-Converters,False
+CP211,Trust Associates,Individual,Noida,Central Noida,2026-03-01,1,4,N,8,7,1,0,0,0,0,0,0,,,,2026-11-15,12.5,0.0,,8.0,Low-Volume Non-Converters,False
+CP223,Sai Infra,Individual,Noida,Greater Noida,2025-06-11,1,7,N,8,6,2,0,0,0,0,0,0,,,,2026-11-23,25.0,0.0,,0.0,Low-Volume Non-Converters,False
+CP041,Balaji Homes,Individual,Noida,Noida Expressway,2026-04-19,1,2,N,7,6,1,0,0,0,0,0,0,,,,2026-11-13,14.285714285714285,0.0,,10.0,Low-Volume Non-Converters,False
+CP097,Sai Estates,Firm,Gurgaon,Golf Course Ext,2026-02-27,7,5,N,7,3,3,0,0,0,0,0,0,,,,2026-10-24,42.857142857142854,0.0,,30.0,Low-Volume Non-Converters,False
+CP130,Star Properties,Individual,Noida,Greater Noida,2026-04-04,1,11,N,7,4,2,1,0,0,0,0,0,,,,2026-11-10,28.57142857142857,0.0,,13.0,Low-Volume Non-Converters,False
+CP189,Urban Infra,Individual,Noida,Noida Expressway,2025-05-11,1,2,N,7,4,1,2,0,0,0,0,0,,,,2026-11-10,14.285714285714285,0.0,,13.0,Low-Volume Non-Converters,False
+CP197,Elite Homes,Aggregator,Gurgaon,New Gurgaon,2025-04-07,17,10,N,7,5,2,0,0,0,0,0,0,,,,2026-10-24,28.57142857142857,0.0,,30.0,Low-Volume Non-Converters,False
+CP214,Om Properties,Individual,Ghaziabad,Crossings Republik,2025-11-06,1,4,N,7,5,2,0,0,0,0,0,0,,,,2026-11-23,28.57142857142857,0.0,,0.0,Low-Volume Non-Converters,False
+CP237,Golden Properties,Individual,Gurgaon,New Gurgaon,2026-02-07,1,3,Y,7,5,1,1,0,0,0,0,0,,,,2026-10-16,14.285714285714285,0.0,,38.0,Low-Volume Non-Converters,False
+CP069,Prime Infra,Aggregator,Gurgaon,Dwarka Expressway,2025-10-19,15,8,N,6,2,4,0,0,0,0,0,0,,,,2026-10-23,66.66666666666666,0.0,,31.0,Low-Volume Non-Converters,False
+CP087,Golden Infra,Firm,Ghaziabad,Indirapuram,2025-11-02,21,5,Y,6,5,1,0,0,0,0,0,0,,,,2026-09-23,16.666666666666664,0.0,,61.0,Dormant (Lapsed 45d+),False
+CP089,Elite Associates,Individual,Gurgaon,Golf Course Ext,2025-02-18,1,11,Y,6,3,2,0,0,0,0,0,0,,,,2026-10-11,33.33333333333333,0.0,,43.0,Low-Volume Non-Converters,False
+CP099,Urban Homes,Individual,Gurgaon,Sohna Road,2025-12-16,1,13,N,6,5,0,1,0,0,0,0,0,,,,2026-10-20,0.0,0.0,,34.0,Low-Volume Non-Converters,False
+CP105,Metro Homes,Firm,Gurgaon,New Gurgaon,2025-04-10,6,10,N,6,3,2,1,0,0,0,0,0,,,,2026-11-10,33.33333333333333,0.0,,13.0,Low-Volume Non-Converters,False
+CP112,Urban Infra,Individual,Noida,Noida Extension,2025-10-17,1,1,Y,6,4,1,1,0,0,0,0,0,,,,2026-11-05,16.666666666666664,0.0,,18.0,Low-Volume Non-Converters,False
+CP116,Om Homes,Individual,Noida,Central Noida,2025-02-10,1,15,Y,6,3,3,0,0,0,0,0,0,,,,2026-09-26,50.0,0.0,,58.0,Dormant (Lapsed 45d+),False
+CP139,Dream Homes,Aggregator,Noida,Central Noida,2025-05-15,6,11,Y,6,4,0,1,0,0,0,0,0,,,,2026-10-07,0.0,0.0,,47.0,Dormant (Lapsed 45d+),False
+CP186,Urban Associates,Firm,Gurgaon,Dwarka Expressway,2025-03-16,24,15,Y,6,4,2,0,0,0,0,0,0,,,,2026-11-12,33.33333333333333,0.0,,11.0,Low-Volume Non-Converters,False
+CP236,Trust Homes,Individual,Noida,Noida Expressway,2025-06-10,1,13,Y,6,3,0,1,0,0,0,0,0,,,,2026-11-06,0.0,0.0,,17.0,Low-Volume Non-Converters,False
+CP064,Royal Associates,Individual,Noida,Greater Noida,2025-10-12,1,0,N,5,2,3,0,0,0,0,0,0,,,,2026-10-21,60.0,0.0,,33.0,Low-Volume Non-Converters,False
+CP104,Prime Realty,Firm,Ghaziabad,Raj Nagar Extension,2025-08-06,10,8,Y,5,3,1,1,0,0,0,0,0,,,,2026-11-23,20.0,0.0,,0.0,Low-Volume Non-Converters,False
+CP110,Urban Infra,Firm,Ghaziabad,Raj Nagar Extension,2026-04-23,17,6,Y,5,3,1,1,0,0,0,0,0,,,,2026-10-23,20.0,0.0,,31.0,Low-Volume Non-Converters,False
+CP126,Royal Realty,Individual,Noida,Greater Noida,2026-04-02,1,1,N,5,3,0,1,0,0,0,0,0,,,,2026-11-11,0.0,0.0,,12.0,Low-Volume Non-Converters,False
+CP153,Shree Estates,Firm,Noida,Noida Extension,2025-04-12,18,1,Y,5,3,2,0,0,0,0,0,0,,,,2026-10-23,40.0,0.0,,31.0,Low-Volume Non-Converters,False
+CP188,Dream Associates,Individual,Ghaziabad,Crossings Republik,2026-03-16,1,12,N,5,3,2,0,0,0,0,0,0,,,,2026-11-08,40.0,0.0,,15.0,Low-Volume Non-Converters,False
+CP010,Royal Infra,Individual,Noida,Noida Expressway,2025-05-09,1,9,Y,4,3,1,0,0,0,0,0,0,,,,2026-10-16,25.0,0.0,,38.0,Low-Volume Non-Converters,False
+CP015,Dream Properties,Individual,Noida,Noida Expressway,2026-04-18,1,0,N,4,2,1,1,0,0,0,0,0,,,,2026-10-20,25.0,0.0,,34.0,Low-Volume Non-Converters,False
+CP022,Galaxy Properties,Individual,Gurgaon,New Gurgaon,2026-02-12,1,0,N,4,4,0,0,0,0,0,0,0,,,,2026-10-05,0.0,0.0,,49.0,Dormant (Lapsed 45d+),False
+CP107,Prime Properties,Firm,Gurgaon,Sohna Road,2025-04-19,17,3,Y,4,2,2,0,0,0,0,0,0,,,,2026-08-17,50.0,0.0,,98.0,Dormant (Lapsed 45d+),False
+CP127,Sai Properties,Firm,Ghaziabad,Raj Nagar Extension,2026-03-14,16,4,N,4,1,3,0,0,0,0,0,0,,,,2026-09-28,75.0,0.0,,56.0,Dormant (Lapsed 45d+),False
+CP131,Balaji Associates,Firm,Noida,Noida Extension,2025-07-24,20,6,N,4,3,1,0,0,0,0,0,0,,,,2026-11-03,25.0,0.0,,20.0,Low-Volume Non-Converters,False
+CP136,Prime Estates,Firm,Noida,Greater Noida,2025-09-29,12,10,N,4,3,1,0,0,0,0,0,0,,,,2026-10-24,25.0,0.0,,30.0,Low-Volume Non-Converters,False
+CP159,Trust Properties,Firm,Noida,Noida Expressway,2025-12-11,23,4,N,4,3,1,0,0,0,0,0,0,,,,2026-10-31,25.0,0.0,,23.0,Low-Volume Non-Converters,False
+CP171,Golden Infra,Aggregator,Ghaziabad,Indirapuram,2025-08-25,17,8,N,4,3,1,0,0,0,0,0,0,,,,2026-11-02,25.0,0.0,,21.0,Low-Volume Non-Converters,False
+CP217,Urban Infra,Individual,Noida,Greater Noida,2025-12-07,1,13,N,4,1,2,0,0,0,0,0,0,,,,2026-10-30,50.0,0.0,,24.0,Low-Volume Non-Converters,False
+CP219,Sai Infra,Individual,Gurgaon,Sohna Road,2025-08-16,1,10,N,4,3,1,0,0,0,0,0,0,,,,2026-10-17,25.0,0.0,,37.0,Low-Volume Non-Converters,False
+CP238,Elite Estates,Aggregator,Noida,Noida Extension,2026-03-01,18,9,N,4,3,1,0,0,0,0,0,0,,,,2026-09-09,25.0,0.0,,75.0,Dormant (Lapsed 45d+),False
+CP093,Balaji Realty,Firm,Noida,Central Noida,2025-07-15,2,3,Y,3,3,0,0,0,0,0,0,0,,,,2026-11-12,0.0,0.0,,11.0,Low-Volume Non-Converters,False
+CP102,Royal Infra,Firm,Noida,Central Noida,2025-02-15,7,3,Y,3,2,1,0,0,0,0,0,0,,,,2026-11-12,33.33333333333333,0.0,,11.0,Low-Volume Non-Converters,False
+CP132,Royal Infra,Individual,Gurgaon,Golf Course Ext,2026-02-24,1,6,Y,3,2,1,0,0,0,0,0,0,,,,2026-10-11,33.33333333333333,0.0,,43.0,Low-Volume Non-Converters,False
+CP137,Golden Realtors,Individual,Gurgaon,New Gurgaon,2025-03-29,1,3,N,3,2,1,0,0,0,0,0,0,,,,2026-10-25,33.33333333333333,0.0,,29.0,Low-Volume Non-Converters,False
+CP143,Trust Realtors,Individual,Noida,Noida Extension,2025-04-06,1,2,N,3,1,2,0,0,0,0,0,0,,,,2026-11-13,66.66666666666666,0.0,,10.0,Low-Volume Non-Converters,False
+CP212,Elite Homes,Individual,Ghaziabad,Indirapuram,2025-03-25,1,0,Y,3,3,0,0,0,0,0,0,0,,,,2026-11-17,0.0,0.0,,6.0,Low-Volume Non-Converters,False
+CP074,Om Infra,Individual,Ghaziabad,Raj Nagar Extension,2025-07-09,1,8,N,2,2,0,0,0,0,0,0,0,,,,2026-10-19,0.0,0.0,,35.0,Low-Volume Non-Converters,False
+CP114,Prime Infra,Individual,Noida,Noida Extension,2025-02-23,1,13,Y,2,2,0,0,0,0,0,0,0,,,,2026-10-03,0.0,0.0,,51.0,Dormant (Lapsed 45d+),False
+CP182,Urban Infra,Firm,Gurgaon,Dwarka Expressway,2025-08-27,17,5,N,2,2,0,0,0,0,0,0,0,,,,2026-08-03,0.0,0.0,,112.0,Dormant (Lapsed 45d+),False
+CP228,Prime Estates,Individual,Noida,Noida Extension,2026-05-20,1,2,N,2,2,0,0,0,0,0,0,0,,,,2026-10-20,0.0,0.0,,34.0,Low-Volume Non-Converters,False
+CP002,Krishna Estates,Individual,Ghaziabad,Raj Nagar Extension,2025-03-21,1,5,N,1,1,0,0,0,0,0,0,0,,,,2026-11-03,0.0,0.0,,20.0,Low-Volume Non-Converters,False
+CP007,Galaxy Infra,Firm,Noida,Greater Noida,2025-12-16,8,7,N,1,1,0,0,0,0,0,0,0,,,,2026-08-27,0.0,0.0,,88.0,Dormant (Lapsed 45d+),False
+CP011,Trust Realtors,Firm,Gurgaon,Sohna Road,2025-08-17,14,3,N,1,1,0,0,0,0,0,0,0,,,,2026-09-22,0.0,0.0,,62.0,Dormant (Lapsed 45d+),False
+CP016,Royal Associates,Individual,Gurgaon,Sohna Road,2026-03-25,1,3,Y,1,0,1,0,0,0,0,0,0,,,,2026-07-03,100.0,0.0,,143.0,Dormant (Lapsed 45d+),False
+CP029,Dream Estates,Individual,Gurgaon,Dwarka Expressway,2025-09-12,1,12,N,1,1,0,0,0,0,0,0,0,,,,2026-08-13,0.0,0.0,,102.0,Dormant (Lapsed 45d+),False
+CP031,Metro Associates,Firm,Ghaziabad,Raj Nagar Extension,2026-03-04,4,4,Y,1,0,1,0,0,0,0,0,0,,,,2026-09-27,100.0,0.0,,57.0,Dormant (Lapsed 45d+),False
+CP034,Galaxy Estates,Firm,Noida,Noida Extension,2025-11-03,3,1,Y,1,1,0,0,0,0,0,0,0,,,,2026-10-13,0.0,0.0,,41.0,Low-Volume Non-Converters,False
+CP036,Galaxy Properties,Individual,Gurgaon,New Gurgaon,2025-03-02,1,4,Y,1,1,0,0,0,0,0,0,0,,,,2026-09-03,0.0,0.0,,81.0,Dormant (Lapsed 45d+),False
+CP046,Sai Homes,Firm,Noida,Noida Extension,2025-07-29,2,7,Y,1,1,0,0,0,0,0,0,0,,,,2026-10-22,0.0,0.0,,32.0,Low-Volume Non-Converters,False
+CP061,Shree Realty,Individual,Gurgaon,New Gurgaon,2025-06-01,1,15,Y,1,0,0,1,0,0,0,0,0,,,,2026-08-08,0.0,0.0,,107.0,Dormant (Lapsed 45d+),False
+CP065,Balaji Infra,Aggregator,Ghaziabad,Raj Nagar Extension,2025-08-14,12,14,N,1,1,0,0,0,0,0,0,0,,,,2026-08-26,0.0,0.0,,89.0,Dormant (Lapsed 45d+),False
+CP070,Trust Realty,Individual,Gurgaon,Dwarka Expressway,2026-02-10,1,2,N,1,1,0,0,0,0,0,0,0,,,,2026-08-08,0.0,0.0,,107.0,Dormant (Lapsed 45d+),False
+CP085,Elite Infra,Individual,Gurgaon,Sohna Road,2025-09-19,1,3,N,1,1,0,0,0,0,0,0,0,,,,2026-09-30,0.0,0.0,,54.0,Dormant (Lapsed 45d+),False
+CP088,Balaji Estates,Firm,Ghaziabad,Indirapuram,2025-09-01,18,6,Y,1,1,0,0,0,0,0,0,0,,,,2026-07-27,0.0,0.0,,119.0,Dormant (Lapsed 45d+),False
+CP108,Metro Infra,Firm,Noida,Noida Expressway,2025-07-09,3,7,N,1,0,1,0,0,0,0,0,0,,,,2026-06-25,100.0,0.0,,151.0,Dormant (Lapsed 45d+),False
+CP129,Om Properties,Individual,Ghaziabad,Raj Nagar Extension,2025-04-10,1,4,Y,1,1,0,0,0,0,0,0,0,,,,2026-07-19,0.0,0.0,,127.0,Dormant (Lapsed 45d+),False
+CP141,Prime Infra,Firm,Noida,Central Noida,2025-07-02,5,14,N,1,1,0,0,0,0,0,0,0,,,,2026-11-08,0.0,0.0,,15.0,Low-Volume Non-Converters,False
+CP146,Prime Associates,Firm,Gurgaon,New Gurgaon,2026-02-09,25,10,N,1,0,0,1,0,0,0,0,0,,,,2026-08-08,0.0,0.0,,107.0,Dormant (Lapsed 45d+),False
+CP154,Shree Associates,Individual,Ghaziabad,Crossings Republik,2026-01-01,1,13,Y,1,1,0,0,0,0,0,0,0,,,,2026-09-01,0.0,0.0,,83.0,Dormant (Lapsed 45d+),False
+CP178,Om Realtors,Individual,Ghaziabad,Crossings Republik,2025-05-03,1,6,Y,1,1,0,0,0,0,0,0,0,,,,2026-07-17,0.0,0.0,,129.0,Dormant (Lapsed 45d+),False
+CP179,Prime Properties,Individual,Gurgaon,New Gurgaon,2026-04-20,1,3,N,1,0,1,0,0,0,0,0,0,,,,2026-07-13,100.0,0.0,,133.0,Dormant (Lapsed 45d+),False
+CP183,Urban Realtors,Individual,Noida,Noida Expressway,2025-12-24,1,9,N,1,0,1,0,0,0,0,0,0,,,,2026-11-04,100.0,0.0,,19.0,Low-Volume Non-Converters,False
+CP201,Trust Properties,Individual,Ghaziabad,Raj Nagar Extension,2025-12-13,1,3,Y,1,1,0,0,0,0,0,0,0,,,,2026-11-15,0.0,0.0,,8.0,Low-Volume Non-Converters,False
+CP209,Balaji Properties,Individual,Gurgaon,Dwarka Expressway,2026-01-05,1,7,N,1,1,0,0,0,0,0,0,0,,,,2026-08-21,0.0,0.0,,94.0,Dormant (Lapsed 45d+),False
+CP216,Om Homes,Individual,Ghaziabad,Indirapuram,2025-04-24,1,15,Y,1,1,0,0,0,0,0,0,0,,,,2026-08-22,0.0,0.0,,93.0,Dormant (Lapsed 45d+),False
+CP221,Prime Realty,Firm,Noida,Central Noida,2025-07-31,11,2,Y,1,0,1,0,0,0,0,0,0,,,,2026-08-11,100.0,0.0,,104.0,Dormant (Lapsed 45d+),False
+CP222,Galaxy Estates,Firm,Gurgaon,Sohna Road,2025-03-26,18,12,Y,1,1,0,0,0,0,0,0,0,,,,2026-08-25,0.0,0.0,,90.0,Dormant (Lapsed 45d+),False
+CP234,Metro Realtors,Firm,Gurgaon,Golf Course Ext,2025-01-31,22,3,N,1,1,0,0,0,0,0,0,0,,,,2026-06-18,0.0,0.0,,158.0,Dormant (Lapsed 45d+),False
+CP005,Elite Infra,Aggregator,Noida,Greater Noida,2025-07-02,22,5,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP018,Elite Realty,Individual,Ghaziabad,Raj Nagar Extension,2026-02-24,1,4,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP020,Trust Infra,Individual,Noida,Noida Extension,2025-03-16,1,9,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP024,Royal Realtors,Firm,Ghaziabad,Crossings Republik,2025-07-11,21,11,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP030,Metro Infra,Individual,Noida,Central Noida,2025-04-06,1,15,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP033,Metro Estates,Firm,Gurgaon,Golf Course Ext,2025-02-17,25,0,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP035,Star Infra,Firm,Noida,Noida Extension,2025-11-25,6,2,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP040,Metro Associates,Individual,Gurgaon,Dwarka Expressway,2025-02-26,1,4,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP044,Dream Homes,Firm,Ghaziabad,Indirapuram,2026-04-03,25,10,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP045,Galaxy Homes,Firm,Ghaziabad,Crossings Republik,2025-10-10,19,2,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP047,Krishna Associates,Individual,Noida,Greater Noida,2025-04-28,1,15,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP055,Prime Realtors,Individual,Ghaziabad,Crossings Republik,2025-10-13,1,1,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP057,Krishna Realtors,Individual,Ghaziabad,Indirapuram,2025-04-22,1,4,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP058,Shree Realty,Firm,Noida,Greater Noida,2026-02-24,10,7,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP059,Sai Homes,Individual,Gurgaon,Dwarka Expressway,2025-07-14,1,3,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP071,Star Properties,Individual,Gurgaon,Dwarka Expressway,2026-03-05,1,4,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP075,Golden Realty,Individual,Ghaziabad,Indirapuram,2025-11-18,1,6,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP076,Star Infra,Aggregator,Gurgaon,New Gurgaon,2025-01-22,10,15,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP078,Shree Infra,Individual,Gurgaon,Dwarka Expressway,2025-08-30,1,12,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP080,Royal Homes,Individual,Noida,Central Noida,2026-01-15,1,15,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP081,Metro Realty,Individual,Noida,Noida Expressway,2025-10-22,1,15,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP083,Royal Estates,Individual,Gurgaon,Dwarka Expressway,2026-05-14,1,7,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP090,Prime Estates,Individual,Noida,Noida Expressway,2025-07-28,1,6,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP091,Metro Estates,Individual,Gurgaon,Sohna Road,2026-03-25,1,4,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP092,Sai Homes,Firm,Noida,Noida Extension,2025-11-15,15,4,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP094,Prime Realty,Individual,Ghaziabad,Crossings Republik,2025-06-17,1,11,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP095,Trust Properties,Individual,Ghaziabad,Raj Nagar Extension,2025-07-12,1,6,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP098,Krishna Realtors,Firm,Ghaziabad,Indirapuram,2026-04-14,6,14,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP118,Dream Infra,Individual,Noida,Greater Noida,2025-10-29,1,12,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP119,Dream Homes,Firm,Noida,Noida Expressway,2025-09-03,22,8,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP128,Dream Associates,Individual,Noida,Greater Noida,2025-07-29,1,13,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP138,Trust Realty,Individual,Ghaziabad,Crossings Republik,2025-03-29,1,6,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP140,Krishna Properties,Individual,Ghaziabad,Indirapuram,2025-03-30,1,9,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP144,Balaji Infra,Individual,Gurgaon,Golf Course Ext,2025-02-20,1,2,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP152,Om Estates,Individual,Ghaziabad,Crossings Republik,2025-08-17,1,2,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP156,Elite Realtors,Firm,Gurgaon,Sohna Road,2026-01-12,12,2,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP160,Trust Associates,Individual,Noida,Greater Noida,2025-08-30,1,2,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP162,Galaxy Infra,Individual,Gurgaon,Sohna Road,2025-03-04,1,0,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP163,Sai Homes,Firm,Gurgaon,Dwarka Expressway,2025-04-17,15,4,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP164,Urban Associates,Firm,Gurgaon,New Gurgaon,2025-07-11,7,10,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP172,Prime Associates,Individual,Noida,Central Noida,2025-02-18,1,2,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP181,Royal Associates,Aggregator,Gurgaon,Golf Course Ext,2025-10-31,4,14,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP193,Elite Estates,Individual,Ghaziabad,Indirapuram,2025-07-14,1,5,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP196,Golden Homes,Firm,Noida,Noida Expressway,2025-02-15,18,4,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP198,Elite Homes,Firm,Ghaziabad,Crossings Republik,2026-05-25,21,10,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP199,Star Realtors,Firm,Ghaziabad,Indirapuram,2025-07-25,10,10,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP215,Metro Properties,Individual,Gurgaon,Golf Course Ext,2025-08-15,1,1,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP230,Shree Homes,Firm,Gurgaon,Dwarka Expressway,2025-12-27,12,9,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP231,Metro Realty,Individual,Noida,Greater Noida,2026-03-20,1,15,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP232,Golden Associates,Aggregator,Gurgaon,Golf Course Ext,2026-01-01,3,6,N,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP233,Galaxy Realtors,Firm,Noida,Noida Expressway,2025-02-26,7,6,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
+CP239,Balaji Infra,Individual,Noida,Noida Expressway,2025-04-16,1,3,Y,0,0,0,0,0,0,0,0,0,,,,,0.0,0.0,,,Dormant (Never Activated),False
